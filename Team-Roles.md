@@ -4,7 +4,6 @@ Roles for each team member:
 - Set up Git
 - Set up Vercel for deployment
 - Setting up API keys (TMDB & JustWatch)
-- Frontend?
 
 ## Member 2
 - 
